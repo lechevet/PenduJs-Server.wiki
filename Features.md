@@ -24,3 +24,11 @@ Room <br>
 - [ ] chat
 - [ ] Affichage "clavier virtuel"
 - [ ] Bouton "Quitter la partie"
+
+Jeu <br>
+- [ ] Images de pendu (progressif)
+- [ ] Dictionnaire de mots
+- [ ] Lettres
+- [ ] Lettres cachées (underscore)
+- [ ] Image de fond
+- [ ] Gagné/Perdu
