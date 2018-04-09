@@ -4,5 +4,8 @@ Gestion des utilisateurs <br>
 - [ ] Gestion de compte <br>
 - [ ] Messagerie <br>
 
-Gestion Lobbies/Rooms <br>
-- [ ] Listing des différentes room
+Listing des différentes room <br>
+- [ ] affichage dans l'ordre de création (+ récent)
+- [ ] Accéder à une room
+- [ ] Recherche de room
+- [ ] Affichage des pseudos des joueurs dans la room
