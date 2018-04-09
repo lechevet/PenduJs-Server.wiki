@@ -9,9 +9,13 @@ Listing des différentes room <br>
 - [ ] Accéder à une room
 - [ ] Recherche de room
 - [ ] Affichage des pseudos des joueurs dans la room
+- [ ] Bouton "Déconnexion"
+- [ ] Bouton "Mon profil"
 
 Room <br>
 - [ ] Affichage du jeu
 - [ ] Liste des participants
+- [ ] Score des participants
 - [ ] chat
 - [ ] Affichage "clavier virtuel"
+- [ ] Bouton "Quitter la partie"
