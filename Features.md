@@ -5,7 +5,7 @@ Gestion des utilisateurs <br>
 - [ ] Messagerie <br>
 
 Menu bar <br>
-- [ ] "Jouer" <- Lien vers le listing
+- [ ] "Jouer" <- Lien vers l'accueil (listing)
 - [ ] "Profil" <- Lien vers profil
 - [ ] "Déconnexion" <- Déconnecter du site
 
