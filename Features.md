@@ -9,3 +9,9 @@ Listing des différentes room <br>
 - [ ] Accéder à une room
 - [ ] Recherche de room
 - [ ] Affichage des pseudos des joueurs dans la room
+
+Room <br>
+- [ ] Affichage du jeu
+- [ ] Liste des participants
+- [ ] chat
+- [ ] Affichage "clavier virtuel"
