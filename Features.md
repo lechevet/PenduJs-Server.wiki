@@ -32,3 +32,12 @@ Jeu <br>
 - [ ] Lettres cachées (underscore)
 - [ ] Image de fond
 - [ ] Gagné/Perdu
+
+Clavier virtuel <br>
+- [ ] Boutons avec les caractères (uniquement l'alphabet)
+- [ ] Grisé quand déjà utilisé
+
+Chat <br>
+- [ ] Box avec les 10(?) derniers messages avec les pseudos (ex: Sumy: Deshtros pd)
+- [ ] Input pour le texte
+- [ ] Appuyer sur entrée pour envoyer
