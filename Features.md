@@ -4,6 +4,11 @@ Gestion des utilisateurs <br>
 - [ ] Gestion de compte <br>
 - [ ] Messagerie <br>
 
+Menu bar <br>
+- [ ] "Jouer" <- Lien vers le listing
+- [ ] "Profil" <- Lien vers profil
+- [ ] "Déconnexion" <- Déconnecter du site
+
 Listing des différentes room <br>
 - [ ] affichage dans l'ordre de création (+ récent)
 - [ ] Accéder à une room
