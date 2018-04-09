@@ -38,6 +38,6 @@ Clavier virtuel <br>
 - [ ] Grisé quand déjà utilisé
 
 Chat <br>
-- [ ] Box avec les 10(?) derniers messages avec les pseudos (ex: Sumy: Deshtros pd)
+- [ ] Box avec les 10(?) derniers messages avec les pseudos
 - [ ] Input pour le texte
 - [ ] Appuyer sur entrée pour envoyer
