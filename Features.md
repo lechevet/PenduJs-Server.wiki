@@ -1,8 +1,8 @@
-- Gestion des utilisateurs
-Inscription
-Connexion
-Gestion de compte
-Messagerie
+Gestion des utilisateurs <br>
+- [ ] Inscription <br>
+- [ ] Connexion <br>
+- [ ] Gestion de compte <br>
+- [ ] Messagerie <br>
 
-- Gestion Lobbies/Rooms
-Listing des différentes room
+Gestion Lobbies/Rooms <br>
+- [ ] Listing des différentes room
